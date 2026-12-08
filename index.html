@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Connects the HTML file to the CSS stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Sets the small icon displayed in the browser tab -->
+    <link rel="icon" type="image/png" href="/favicon.png" />
+
+    <!-- Sets the title displayed in the browser tab -->
+    <title>Bleood and Lucy Project</title>
+  </head>
+
+  <body>
+    <!-- Audio files used when the artist buttons are clicked -->
+    <audio src="sounds/Oh my God.mp3" id="omg"></audio>
+    <audio id="selecturheroes" src="sounds/Select your heroes.mp3"></audio>
+
+    <!-- Audio player used for album previews -->
+    <audio id="albumPreview"></audio>
+
+    <!-- ===================================== -->
+    <!-- LEFT SECTION: Artist Buttons         -->
+    <!-- ===================================== -->
+
+    <!-- Holds the two artist buttons -->
+    <div class="button-row" id="buttonRow">
+      <!-- Lucy's button: runs lucyClicked() when clicked -->
+      <div class="button-box" id="lucyButton" onclick="lucyClicked()">
+        <img src="images/Lucy.png" alt="Lucy Bedroque" />
+        <h3 class="L-B">L</h3>
+      </div>
+
+      <!-- Bleood's button: runs bleoodClicked() when clicked -->
+      <div class="button-box" id="bleoodButton" onclick="bleoodClicked()">
+        <img src="images/Bleood.jpg" alt="Bleood" />
+        <h4 class="L-B">B</h4>
+      </div>
+    </div>
+
+    <!-- ===================================== -->
+    <!-- MIDDLE SECTION: Artist Info + Video   -->
+    <!-- ===================================== -->
+
+    <div class="middle-row">
+      <!-- Holds the artist's name and biography -->
+      <div class="Info-Bio lucy-font">
+        <!-- JavaScript changes this heading for each artist -->
+        <h1 id="name">Welcome to Bleood and Lucy's music exhibit</h1>
+
+        <!-- JavaScript replaces this paragraph with artist information -->
+        <p id="Information and Bio">
+          I created this project to explore my interest in music. I wanted to
+          build a website where people could learn about these artists, explore
+          their discography, and watch their music videos. I wanted to showcase
+          these artists as i hopefully i can put people onto these artists.
+        </p>
+      </div>
+
+      <!-- Holds the music video for the selected artist -->
+      <div class="video-box">
+        <!-- JavaScript changes the video source when an artist is selected -->
+        <video id="musicVideo" controls poster="images/home-thumbnail.png">
+          <!-- Default video displayed before an artist is selected -->
+          <source src="videos/music-video.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </div>
+
+    <!-- ===================================== -->
+    <!-- RIGHT SECTION: Albums + Discography   -->
+    <!-- ===================================== -->
+
+    <div class="album-row">
+      <!-- Holds all four album covers -->
+      <div class="albums red">
+        <!-- First horizontal row of album covers -->
+        <div class="half yellow">
+          <div class="square black">
+            <img src="images/cd.png" id="album1" />
+          </div>
+
+          <div class="square black">
+            <img src="images/cd.png" id="album2" />
+          </div>
+        </div>
+
+        <!-- Second horizontal row of album covers -->
+        <div class="half green">
+          <div class="square black">
+            <img src="images/cd.png" id="album3" />
+          </div>
+
+          <div class="square black">
+            <img src="images/cd.png" id="album4" />
+          </div>
+        </div>
+      </div>
+
+      <!-- ===================================== -->
+      <!-- DISCOGRAPHY INFO BOX                  -->
+      <!-- ===================================== -->
+
+      <!-- Displays information about the selected artist's albums -->
+      <div class="orange_box lucy-font">
+        <!-- JavaScript changes this heading for each artist -->
+        <h2 id="works">Discography info</h2>
+
+        <!-- JavaScript replaces this paragraph with discography information -->
+        <p id="album information">
+          Select one of the buttons to view the artist's albums and discography.
+          You can click on an album cover on their page to hear a song preview
+          off that album!
+        </p>
+      </div>
+    </div>
+
+    <!-- ===================================== -->
+    <!-- JAVASCRIPT                            -->
+    <!-- ===================================== -->
+
+    <!-- Connects the HTML page to the JavaScript file -->
+    <script src="script.js"></script>
+  </body>
+</html>

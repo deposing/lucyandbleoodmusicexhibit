@@ -1,0 +1,485 @@
+/* ===================================== */
+/* FONTS                                 */
+/* ===================================== */
+
+/* Imports the font used throughout the website */
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
+/* ===================================== */
+/* MAIN PAGE LAYOUT                      */
+/* ===================================== */
+
+/* The 100vh and 100vw set the size of the body to fill the viewport */
+body {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  margin: 0;
+}
+
+/* ===================================== */
+/* LEFT SECTION: ARTIST BUTTONS          */
+/* ===================================== */
+
+/* Controls the section that holds the artist buttons */
+.button-row {
+  width: 25%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: #17171b;
+}
+
+/* Controls the appearance and size of the artist buttons */
+.button-box {
+  height: 50%;
+  width: 100%;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+.button-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0.6;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+.button-box:hover img {
+  transform: scale(1.08);
+  opacity: 0.85;
+}
+/* Makes the buttons slightly transparent when hovered over */
+.button-box:hover {
+  opacity: 0.8;
+}
+
+/* Makes the buttons slightly smaller when clicked */
+.button-box:active {
+  transform: scale(0.97);
+}
+
+/* Centers content inside its parent box */
+.center-content {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+/* Sets the font, size, and color of the L and B letters */
+.L-B {
+  font-family: "Georgia";
+  font-size: 100px;
+  margin: 0;
+  color: black;
+  position: relative;
+  z-index: 1;
+}
+
+/* ===================================== */
+/* MIDDLE SECTION: ARTIST INFO + VIDEO   */
+/* ===================================== */
+
+/* Controls the middle section that holds the artist information and video */
+.middle-row {
+  height: 100%;
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+  background-color: #34343d;
+  color: #e8e5e8;
+}
+
+/* Controls the artist information section */
+.Info-Bio {
+  height: 50%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Centers the text vertically */
+  align-items: center; /* Centers the text horizontally */
+  text-align: center; /* Centers the actual text */
+  box-sizing: border-box;
+}
+
+/* Controls the artist name */
+#name {
+  text-align: center;
+  font-size: 36px;
+}
+
+/* Controls the artist biography */
+#Information\ and\ Bio {
+  text-align: center;
+  font-size: 22px;
+  line-height: 1.6;
+}
+
+/* Sets the font used for artist information */
+.lucy-font {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+/* Changes the font size of paragraphs inside elements with the lucy-font class */
+.lucy-font p {
+  font-size: 16.5px;
+}
+
+/* Controls the box that holds the music video */
+.video-box {
+  height: 50%;
+  width: 100%;
+  display: none;
+  border: 3px solid white;
+  border-radius: 10px;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* Makes the video fill the video box */
+.video-box video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+/* ===================================== */
+/* RIGHT SECTION: ALBUMS + DISCOGRAPHY   */
+/* ===================================== */
+
+/* Controls the section that holds the albums and discography */
+.album-row {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 30%;
+  background-color: #17171b;
+}
+
+/* Controls the album covers section */
+.albums {
+  height: 50%;
+  width: 100%;
+}
+
+/* Splits the album section into two horizontal halves */
+.half {
+  height: 50%;
+  width: 100%;
+  display: flex;
+}
+
+/* Controls the size of each individual album square */
+.square {
+  height: 100%;
+  width: 50%;
+}
+
+/* Makes sure images do not become larger than their parent box */
+img {
+  max-height: 100%;
+  max-width: 100%;
+}
+
+/* Makes album images fill their individual squares */
+.square img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Makes album images look clickable */
+#album1,
+#album2,
+#album3,
+#album4 {
+  cursor: pointer;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* Makes album images grow when hovered over */
+#album1:hover,
+#album2:hover,
+#album3:hover,
+#album4:hover {
+  transform: scale(1.08);
+  opacity: 0.8;
+}
+
+/* Makes album images shrink when clicked */
+#album1:active,
+#album2:active,
+#album3:active,
+#album4:active {
+  transform: scale(0.9);
+  opacity: 0.7;
+}
+
+/* ===================================== */
+/* DISCOGRAPHY INFO BOX                  */
+/* ===================================== */
+
+/* Controls the discography information box */
+.orange_box {
+  height: 50%;
+  width: 100%;
+  font-size: 10px;
+  background-color: #a6a3b5;
+  color: #17171b;
+}
+
+/* Controls the discography heading */
+#works {
+  text-align: center;
+  font-size: 36px;
+}
+
+/* Controls the discography paragraph */
+#album\ information {
+  text-align: center;
+  font-size: 20px;
+}
+
+/* Removes the default margin around h2 headings */
+h2 {
+  margin: 0;
+}
+
+/* ===================================== */
+/* ARTIST SIDEBAR                        */
+/* ===================================== */
+
+/* Controls the artist sidebar that appears after selecting an artist */
+.artist-sidebar {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* Makes the artist picture clickable */
+.artist-sidebar img {
+  cursor: pointer;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* Makes the artist picture slightly larger when hovered over */
+.artist-sidebar img:hover {
+  transform: scale(1.03);
+  opacity: 0.85;
+}
+
+/* Controls the text underneath the artist picture */
+.artist-sidebar p {
+  font-size: 14px;
+  margin: 5px;
+  color: black;
+}
+
+/* ===================================== */
+/* COLORS                                */
+/* ===================================== */
+
+/* Gives elements with the purple class a purple background */
+.purple {
+  background-color: #523d64;
+}
+
+/* Gives elements with the green class a green background */
+.green {
+  background-color: #85e21f;
+}
+
+/* Gives elements with the yellow class a yellow background */
+.yellow {
+  background-color: #ffeca7;
+}
+
+/* Gives elements with the black class a black background */
+.black {
+  background-color: #000000;
+}
+
+/* Gives elements with the red class a red background */
+.red {
+  background-color: rgb(156, 40, 40);
+}
+
+/* Gives elements with the white class a white background */
+.white {
+  background-color: white;
+}
+
+/* ===================================== */
+/* MOBILE LAYOUT                         */
+/* ===================================== */
+
+/* These styles only apply when the screen is 600 pixels wide or smaller */
+@media only screen and (max-width: 600px) {
+  /* Changes the body layout for mobile screens */
+  body {
+    display: block;
+    height: 100vh;
+    width: 100%;
+  }
+
+  /* Keeps the button section at the top */
+  .button-row {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 90px;
+  }
+
+  /* Makes each artist button take up half the row */
+  .button-box {
+    width: 50%;
+    height: 100%;
+  }
+
+  /* Makes the L and B letters smaller */
+  .L-B {
+    font-size: 40px;
+  }
+
+  /* Adjusts the middle section */
+  .middle-row {
+    height: 50%;
+    width: 100%;
+    display: block;
+    overflow: hidden;
+  }
+
+  /* Centers the information inside the middle row */
+  .Info-Bio {
+    width: 100%;
+    height: 50%;
+    padding: 10px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+  }
+
+  /* Makes the main heading smaller on mobile */
+  #name {
+    font-size: 18px !important;
+    line-height: 1.2;
+    margin: 5px 0;
+    text-align: center;
+  }
+
+  /* Makes the information paragraph smaller on mobile */
+  #Information\ and\ Bio {
+    font-size: 16px !important;
+    line-height: 1.4;
+    margin: 5px 0;
+    text-align: center;
+  }
+
+  /* Adjusts the artist sidebar */
+  .artist-sidebar {
+    width: 100%;
+    height: 90px;
+    min-height: 90px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  /* Makes the artist name in the sidebar smaller */
+  .artist-sidebar h1 {
+    font-size: 18px !important;
+    line-height: 1.2;
+    text-align: center;
+    margin: 5px;
+  }
+
+  /* Adjusts the artist picture */
+  .artist-sidebar img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    display: block;
+  }
+
+  /* Keeps the home button in the top-right corner */
+
+  /* Places the album section underneath the middle section */
+  .album-row {
+    height: 40%;
+    width: 100%;
+  }
+
+  /* Makes the album section fill its container */
+
+  /* Makes the album section fill its available space */
+  .album-row {
+    width: 100%;
+    height: 40vh;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Creates two equal rows */
+  .albums {
+    width: 100%;
+    height: 100%;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Places two album covers in each row */
+  .half {
+    width: 100%;
+    height: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Makes each album square fill its grid space */
+  .square {
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Makes each album image fill its square */
+  .square img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Hides discography information on mobile */
+  .orange_box {
+    display: none;
+  }
+}
