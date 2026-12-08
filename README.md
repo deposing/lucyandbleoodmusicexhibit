@@ -10,13 +10,8 @@ Music videos and album previews
 Interactive buttons and images
 
 Responsive desktop and mobile layouts
+Project Documentation
 
-What I Learned
+Included PDFs document my iterative design process and UX testing with five users.
 
-HTML, CSS, and Vanilla JavaScript
-
-DOM manipulation and interactive features
-
-Responsive web design
-
-UX testing and improving designs through user feedback
+Created by: Adrian Chepool
