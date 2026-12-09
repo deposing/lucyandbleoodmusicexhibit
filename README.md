@@ -1,4 +1,4 @@
-# lucyandbleoodmusicexhibit
+# Lucy and Bleood Exhibit
 My first front-end website, created as a high school student to showcase artists Lucy Bedroque and Bleood.
 
 Features
