@@ -85,7 +85,7 @@ function lucyClicked() {
 
   // Changes the music video and its volume
   document.getElementById("musicVideo").src = "music videos/SPEED DEMON.mp4";
-  document.getElementById("musicVideo").volume = 0.3;
+  document.getElementById("musicVideo").volume = 0.2;
 
   // Changes Lucy's name and biography
   document.getElementById("name").innerHTML = "Lucy Bedroque";
